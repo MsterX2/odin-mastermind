@@ -22,11 +22,15 @@ class Mastermind
   end
 
   def code_maker_human?
-    
+    puts "code maker are you human?"
+    is_human = gets.to_s.chomp.downcase
+    @code_maker.is_human = is_human == "yes" ? true : false
   end
 
   def code_breaker_human?
-    
+    puts "code breaker are you human?"
+    is_human = gets.to_s.chomp.downcase
+    @code_breaker.is_human = is_human == "yes" ? true : false
   end
 
   def pick_secret_code
